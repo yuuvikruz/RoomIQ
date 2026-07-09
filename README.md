@@ -1,4 +1,4 @@
-#PropIQ
+#RoomIQ
 
 AI-Powered Property Listing Platform
 Built a smart real-estate listing platform that uses AI to analyze and grade property photos (A–D) based on factors like lighting, clarity, and presentation. The system helps buyers quickly identify high-quality listings while encouraging sellers to upload better images.
